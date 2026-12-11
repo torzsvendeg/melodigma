@@ -1,30 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Centered Text</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estel · Redirigiendo a Instagram...</title>
+
+  <!--
+    INSTRUCCIÓN:
+    Reemplaza "https://www.instagram.com/TU_USUARIO_ESTEL/" por el enlace real
+    de tu cuenta de Instagram en las 3 líneas marcadas abajo.
+  -->
+
+  <!-- 1. Redirección automática HTML (0 segundos de espera) -->
+  <meta http-equiv="refresh" content="0; url=https://www.instagram.com/TU_USUARIO_ESTEL/" />
+
+  <script>
+    // 2. Redirección automática mediante JavaScript (respaldo inmediato)
+    const INSTAGRAM_URL = "https://www.instagram.com/TU_USUARIO_ESTEL/";
+    window.location.replace(INSTAGRAM_URL);
+  </script>
+
   <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      background-color: #000000;
-      color: #ffffff;
-      font-family: system-ui, -apple-system, sans-serif;
-      text-align: center;
-      padding: 1rem;
+    * {
       box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background-color: #1E2242;
+      color: #FFFFFF;
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      text-align: center;
+    }
+
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background-color: #292F59;
+      border: 3px solid #7E88B8;
+      border-radius: 1.5rem;
+      padding: 2rem 1.5rem;
+      box-shadow: 0 12px 30px rgba(10, 14, 34, 0.45);
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+      color: #FFD54F;
     }
 
     p {
-      margin: 0;
-      font-size: 1.5rem;
+      font-size: 0.95rem;
+      color: #E0E7FF;
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      width: 100%;
+      padding: 0.85rem 1.25rem;
+      border-radius: 1rem;
+      background-color: #4CAF50;
+      color: #FFFFFF;
+      font-weight: 700;
+      text-decoration: none;
+      margin-bottom: 0.75rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: #388E3C;
+    }
+
+    .btn-secondary {
+      display: inline-block;
+      font-size: 0.85rem;
+      color: #4DD0E1;
+      text-decoration: underline;
     }
   </style>
 </head>
 <body>
-  <p>ns q hacer aqui pero bueno</p>
+  <main class="card">
+    <h1>📸 Redirigiendo a Estel...</h1>
+    <p>Te estamos llevando a nuestro perfil oficial de Instagram. Si no se abre automáticamente, pulsa el botón:</p>
+
+    <!-- 3. Enlace manual de respaldo -->
+    <a class="btn-primary" href="https://www.instagram.com/TU_USUARIO_ESTEL/">
+      Ir al Instagram de Estel →
+    </a>
+
+    <a class="btn-secondary" href="./index.html">
+      ← Volver a Melodigma
+    </a>
+  </main>
 </body>
 </html>
