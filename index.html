@@ -724,7 +724,6 @@
         </div>
 
         <!-- PANEL 4: PODCAST -->
-       <!-- PANEL 4: FICCIÓN SONORA / PODCAST (REEMPLAZAR EN index.html) -->
         <div id="tm-panel-podcast" class="hidden space-y-4">
           <div class="bg-crema rounded-2xl p-5 sm:p-6 border-2 border-pergamino space-y-5">
 
@@ -768,15 +767,27 @@
                   </p>
                 </div>
 
-                <!-- Reproductor HTML5 del Episodio 1 -->
-                <div class="bg-crema rounded-2xl p-4 border-2 border-pergamino space-y-2">
-                  <p class="font-display font-bold text-xs uppercase tracking-wide text-madera flex items-center gap-1.5">
-                    <span>🎙️</span> Escuchar Episodio 1: ¿Qué es el cavaquinho?
-                  </p>
-                  <audio controls preload="metadata" class="w-full">
-                    <source src="./img/Podcast trozo.m4a" type="audio/mp4" />
-                    Tu navegador no soporta la reproducción de audio HTML5.
-                  </audio>
+                <!-- Reproductor de SoundCloud del Episodio 1 Completo -->
+                <div class="bg-crema rounded-2xl p-4 border-2 border-pergamino space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <p class="font-display font-bold text-xs uppercase tracking-wide text-madera flex items-center gap-1.5">
+                      <span>🎙️</span> Episodio 1 Completo: ¿Qué es el cavaquinho?
+                    </p>
+                    <a href="https://soundcloud.com/melodigma/luana-pereira-qu-es-el?si=c566f7457eb948f4abe26953dbd67d00&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+                      target="_blank" rel="noopener noreferrer"
+                      class="px-3 py-1 rounded-xl bg-[#FF5500] hover:bg-[#E64A00] text-white font-display font-bold text-[11px] shadow-sm transition">
+                      ☁️ Abrir en SoundCloud ↗
+                    </a>
+                  </div>
+                  <iframe
+                    width="100%"
+                    height="166"
+                    scrolling="no"
+                    frameborder="no"
+                    allow="autoplay"
+                    class="w-full rounded-xl border border-pergamino/60"
+                    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/melodigma/luana-pereira-qu-es-el&color=%234CAF50&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false">
+                  </iframe>
                 </div>
               </div>
             </div>
