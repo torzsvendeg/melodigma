@@ -724,27 +724,84 @@
         </div>
 
         <!-- PANEL 4: PODCAST -->
-        <div id="tm-panel-podcast" class="hidden bg-crema rounded-2xl p-5 border-2 border-pergamino space-y-4">
-          <span class="text-xs font-extrabold uppercase text-cyan-800 bg-cyan-100 px-3 py-1 rounded-full">Podcast Gratuito · Conectado con el Libro</span>
-          <h3 class="font-display font-bold text-2xl text-madera">Un mundo de instrumentos · Armonía por el mundo</h3>
-          <div class="bg-white rounded-2xl p-4 border-2 border-celeste flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-            <div class="space-y-1">
-              <span class="text-[11px] font-extrabold uppercase text-lupaOscuro bg-green-100 px-2.5 py-0.5 rounded-full">Episodio 1 · Brasil 🇧🇷</span>
-              <h4 class="font-display font-bold text-lg text-madera">Luana Pereira — ¿Qué es el cavaquinho?</h4>
-              <p class="text-xs text-maderaSuave font-semibold">Descubre este instrumento brasileño de cuatro cuerdas y su papel esencial en el <strong>samba</strong> y el <strong>choro</strong>.</p>
+       <!-- PANEL 4: FICCIÓN SONORA / PODCAST (REEMPLAZAR EN index.html) -->
+        <div id="tm-panel-podcast" class="hidden space-y-4">
+          <div class="bg-crema rounded-2xl p-5 sm:p-6 border-2 border-pergamino space-y-5">
+
+            <!-- Cabecera del Podcast -->
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-pergamino/60 pb-4">
+              <div>
+                <span class="text-xs font-extrabold uppercase text-cyan-800 bg-cyan-100 px-3 py-1 rounded-full">Podcast Oficial Gratuito · Conectado con el Libro</span>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-madera mt-1.5">Notas por el Mundo</h3>
+                <p class="text-xs sm:text-sm text-maderaSuave font-semibold mt-0.5">
+                  Un podcast de <strong>Estel</strong> · Descubre instrumentos musicales de diferentes rincones del planeta.
+                </p>
+              </div>
+              <span class="px-3.5 py-1.5 rounded-2xl bg-[#1E2242] text-dorado font-display font-bold text-xs border-2 border-dorado shadow-sm">
+                🎧 Acceso Libre
+              </span>
             </div>
-            <button onclick="playMelody('brasil'); showToast('🎧 Reproduciendo muestra de Cavaquinho...', 'info');" class="px-4 py-2.5 rounded-2xl bg-celeste/30 hover:bg-celeste/60 text-madera font-display font-bold text-xs border-2 border-celeste whitespace-nowrap">▶️ Escuchar Cavaquinho</button>
+
+            <!-- Tarjeta Principal: Portada + Reproductor del Episodio 1 -->
+            <div class="bg-white rounded-3xl border-2 border-celeste shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12">
+              <!-- Portada del Podcast -->
+              <div class="md:col-span-5 bg-[#0C1D42] flex items-center justify-center p-4">
+                <img src="./img/Notas por el mundo musical.png" alt="Portada Podcast Notas por el Mundo - Melodigma"
+                  class="w-full max-w-[280px] aspect-square object-cover rounded-2xl border-2 border-dorado/70 shadow-lg" />
+              </div>
+
+              <!-- Información y Reproductor de Audio -->
+              <div class="md:col-span-7 p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                <div class="space-y-2.5">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-extrabold uppercase text-lupaOscuro bg-green-100 px-3 py-1 rounded-full">Episodio 1 · Disponible</span>
+                    <span class="text-xs font-extrabold text-maderaSuave bg-crema px-3 py-1 rounded-full border border-pergamino">🇧🇷 Brasil</span>
+                  </div>
+                  <h4 class="font-display font-bold text-xl sm:text-2xl text-madera">
+                    Luana Pereira — ¿Qué es el cavaquinho?
+                  </h4>
+                  <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                    ¡Hola, hola! Bienvenidos a <strong>Notas por el Mundo</strong>, el podcast donde cuatro amigos de diferentes partes del planeta nos enseñan los instrumentos más especiales de sus países.
+                  </p>
+                  <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                    En este primer episodio viajamos hasta Brasil de la mano de <strong>Luana Pereira</strong> para escuchar cómo suena el <strong>cavaquinho</strong>, un instrumento de cuatro cuerdas que llena de ritmo géneros como el <strong>samba</strong> (junto al pandeiro) y el <strong>choro</strong>.
+                  </p>
+                </div>
+
+                <!-- Reproductor HTML5 del Episodio 1 -->
+                <div class="bg-crema rounded-2xl p-4 border-2 border-pergamino space-y-2">
+                  <p class="font-display font-bold text-xs uppercase tracking-wide text-madera flex items-center gap-1.5">
+                    <span>🎙️</span> Escuchar Episodio 1: ¿Qué es el cavaquinho?
+                  </p>
+                  <audio controls preload="metadata" class="w-full">
+                    <source src="./img/Podcast trozo.m4a" type="audio/mp4" />
+                    Tu navegador no soporta la reproducción de audio HTML5.
+                  </audio>
+                </div>
+              </div>
+            </div>
+
+            <!-- Próximos Episodios -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+              <div class="bg-white p-3.5 rounded-2xl border-2 border-pergamino/70 space-y-1">
+                <span class="font-extrabold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full text-[10px]">Próximamente</span>
+                <p class="font-display font-bold text-sm text-madera">🇨🇳 Episodio 2 · China</p>
+                <p class="text-maderaSuave font-semibold">Li Wei nos acerca los sonidos y melodías tradicionales de China.</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-2xl border-2 border-pergamino/70 space-y-1">
+                <span class="font-extrabold text-purple-800 bg-purple-100 px-2 py-0.5 rounded-full text-[10px]">Próximamente</span>
+                <p class="font-display font-bold text-sm text-madera">🇭🇺 Episodio 3 · Hungría</p>
+                <p class="text-maderaSuave font-semibold">Nagy Emese nos descubre las raíces musicales y danzas de Hungría.</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-2xl border-2 border-pergamino/70 space-y-1">
+                <span class="font-extrabold text-red-800 bg-red-100 px-2 py-0.5 rounded-full text-[10px]">Próximamente</span>
+                <p class="font-display font-bold text-sm text-madera">🇧🇴 Episodio 4 · Bolivia</p>
+                <p class="text-maderaSuave font-semibold">Diego Quispe nos invita a explorar los instrumentos tradicionales de Bolivia.</p>
+              </div>
+            </div>
+
           </div>
         </div>
-
-        <!-- PANEL 5: PELÍCULA -->
-        <div id="tm-panel-pelicula" class="hidden bg-crema rounded-2xl p-5 border-2 border-pergamino space-y-3">
-          <span class="text-xs font-extrabold uppercase text-purple-800 bg-purple-100 px-3 py-1 rounded-full">Largometraje TV · Clan TV / Boing</span>
-          <h3 class="font-display font-bold text-2xl text-madera">Película Precuela: "La Desaparición de La Aurora"</h3>
-          <p class="text-sm text-madera/90 leading-relaxed">Cuenta la historia de <strong>Aurora Valcárcel</strong>, fundadora de la Escuela Armonía, la creación del violín <strong>"La Aurora"</strong> y el origen de su leyenda.</p>
-        </div>
-      </div>
-    </section>
 
     <!-- ===================================================================== -->
     <!-- SECCIÓN 5: CONCURSO DE DIBUJOS                                        -->
