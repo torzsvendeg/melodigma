@@ -694,35 +694,99 @@
         </div>
 
         <!-- PANEL 3: LIBRO -->
-        <div id="tm-panel-libro" class="hidden bg-crema rounded-2xl p-5 border-2 border-pergamino space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <span class="text-xs font-extrabold uppercase text-amber-800 bg-amber-100 px-3 py-1 rounded-full">Ficción y Divulgación Musical · Códigos QR Sonoros</span>
-              <h3 class="font-display font-bold text-2xl text-madera mt-1">Libro Oficial: "El enigma de las notas ocultas"</h3>
+    <!-- PANEL 3: LIBRO INTERACTIVO + QR (REEMPLAZAR EN index.html) -->
+        <div id="tm-panel-libro" class="hidden space-y-4">
+          <div class="bg-crema rounded-2xl p-5 sm:p-6 border-2 border-pergamino space-y-5">
+
+            <!-- Cabecera del Libro -->
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-pergamino/60 pb-4">
+              <div>
+                <span class="text-xs font-extrabold uppercase text-amber-800 bg-amber-100 px-3 py-1 rounded-full">Ficción y Divulgación Musical · Códigos QR Sonoros</span>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-madera mt-1.5">El enigma de las notas ocultas</h3>
+                <p class="text-xs sm:text-sm text-maderaSuave font-semibold mt-0.5">
+                  Libro ilustrado físico y digital · Conectado con el podcast <strong>Notas por el Mundo</strong>.
+                </p>
+              </div>
+              <a href="./tienda.html" class="px-4 py-2.5 rounded-2xl bg-dorado hover:bg-amber-400 text-madera font-display font-bold text-sm shadow-btn transition">
+                🛒 Comprar Libro (18,95 €)
+              </a>
             </div>
-            <a href="./tienda.html?producto=12" class="px-4 py-2 rounded-2xl bg-dorado hover:bg-amber-400 text-madera font-display font-bold text-xs shadow-btn">🛒 Comprar Libro (18,95 €)</a>
-          </div>
-          <details class="group bg-white rounded-2xl border-2 border-dorado p-4">
-            <summary class="font-display font-bold text-base text-madera cursor-pointer list-none flex items-center justify-between">
-              <span>📖 Leer Vista Previa Gratuita: Prólogo del Libro</span>
-              <span class="text-lupaOscuro text-xs bg-green-100 px-3 py-1 rounded-full">Desplegar prólogo ▼</span>
-            </summary>
-            <div class="mt-4 pt-3 border-t border-pergamino/60 space-y-3 text-sm text-madera/90 leading-relaxed font-serif">
-              <p>En la Escuela Armonía había un lugar al que casi nadie entraba: el almacén. Allí descansaban instrumentos que llevaban años sin sonar, cajas de partituras, atriles torcidos y hasta una marioneta de un director de orquesta que, según algunos alumnos, movía los ojos cuando nadie lo miraba.</p>
-              <p>Pero aquella noche, después de que la directora <strong>Doña Beatriz Valcárcel</strong> regresara de su viaje a Sevilla, algo había cambiado. El armario ya no parecía un simple mueble viejo. Sus puertas brillaban suavemente y <strong>seis pequeñas luces</strong> de colores aparecieron sobre ellas.</p>
-              <p>La directora reunió en el almacén a <strong>Luana Pereira, Li Wei, Nagy Emese, Diego Quispe</strong> y al profesor <strong>Arjun Sharma</strong>: <em>"Visitaremos seis países. Descubriremos sus instrumentos, sus canciones, sus bailes y sus tradiciones. No viajaremos como turistas, sino como músicos, detectives y exploradores."</em></p>
+
+            <!-- Tarjeta Principal: Portada + Sinopsis y Breve Adelanto -->
+            <div class="bg-white rounded-3xl border-2 border-dorado shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12">
+              <!-- Portada del Libro -->
+              <div class="md:col-span-5 bg-[#FFF3DF] flex items-center justify-center p-5 border-b-2 md:border-b-0 md:border-r-2 border-pergamino/40">
+                <img src="./img/unnamed.png" alt="Portada del libro El enigma de las notas ocultas - Melodigma"
+                  class="w-full max-w-[260px] aspect-[3/4] object-cover rounded-2xl border-2 border-pergamino shadow-lg" />
+              </div>
+
+              <!-- Sinopsis + Pequeño Adelanto del Prólogo -->
+              <div class="md:col-span-7 p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                <div class="space-y-3">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-extrabold uppercase text-lupaOscuro bg-green-100 px-3 py-1 rounded-full">📖 Vista Previa</span>
+                    <span class="text-xs font-extrabold text-maderaSuave bg-crema px-3 py-1 rounded-full border border-pergamino">6 Países · Códigos QR</span>
+                  </div>
+
+                  <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                    En el almacén de la Escuela Armonía se esconde un antiguo armario cuyas puertas comienzan a brillar tras el regreso de <strong>Doña Beatriz Valcárcel</strong>. Con seis luces misteriosas y melodías desconocidas saliendo de su interior, <strong>Luana Pereira, Li Wei, Nagy Emese, Diego Quispe</strong> y el profesor <strong>Arjun Sharma</strong> emprenderán un viaje musical por seis países y sus tradiciones.
+                  </p>
+
+                  <!-- Breve extracto del Prólogo -->
+                  <div class="bg-crema rounded-2xl p-4 border-2 border-pergamino/80 space-y-2">
+                    <p class="font-display font-bold text-xs uppercase tracking-wide text-terracota">✨ Adelanto del Prólogo</p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed font-serif italic">
+                      «El armario ya no parecía un simple mueble viejo. Sus puertas brillaban suavemente. Las notas musicales talladas en madera parecían moverse y, desde su interior, llegaban sonidos que no pertenecían a ninguna canción que los alumnos conocieran... Y, de repente, seis pequeñas luces aparecieron sobre sus puertas. Cada una parecía esconder un lugar. Cada una guardaba una historia que todavía estaba esperando ser contada.»
+                    </p>
+                    <p class="text-[11px] font-bold text-maderaSuave pt-1">
+                      ¿Quieres descubrir adónde llevan las seis luces? Consigue el libro completo en nuestra tienda oficial.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                  <a href="./tienda.html" class="flex-1 text-center py-2.5 px-4 rounded-2xl bg-lupa hover:bg-lupaOscuro text-white font-display font-bold text-sm shadow-btn transition">
+                    🛒 Conseguir el Libro Completo
+                  </a>
+                </div>
+              </div>
             </div>
-          </details>
-          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
-            <button onclick="playMelody('brasil')" class="p-3 rounded-2xl bg-white hover:bg-green-50 border-2 border-pergamino text-left"><p class="font-display font-bold text-xs">🇧🇷 Brasil</p><p class="text-[11px] text-lupaOscuro font-bold">🔊 QR Samba</p></button>
-            <button onclick="playMelody('china')" class="p-3 rounded-2xl bg-white hover:bg-red-50 border-2 border-pergamino text-left"><p class="font-display font-bold text-xs">🇨🇳 China</p><p class="text-[11px] text-red-700 font-bold">🔊 QR Erhu</p></button>
-            <button onclick="playMelody('hungria')" class="p-3 rounded-2xl bg-white hover:bg-purple-50 border-2 border-pergamino text-left"><p class="font-display font-bold text-xs">🇭🇺 Hungría</p><p class="text-[11px] text-purple-700 font-bold">🔊 QR Czardas</p></button>
-            <button onclick="playMelody('bolivia')" class="p-3 rounded-2xl bg-white hover:bg-amber-50 border-2 border-pergamino text-left"><p class="font-display font-bold text-xs">🇧🇴 Bolivia</p><p class="text-[11px] text-amber-700 font-bold">🔊 QR Andino</p></button>
-            <button onclick="playMelody('india')" class="p-3 rounded-2xl bg-white hover:bg-blue-50 border-2 border-pergamino text-left"><p class="font-display font-bold text-xs">🇮🇳 India</p><p class="text-[11px] text-blue-700 font-bold">🔊 QR Raga</p></button>
-            <button onclick="playMelody('aurora')" class="p-3 rounded-2xl bg-white hover:bg-pink-50 border-2 border-pergamino text-left"><p class="font-display font-bold text-xs">🇪🇸 España</p><p class="text-[11px] text-pink-700 font-bold">🔊 QR Guitarra</p></button>
+
+            <!-- Muestras Interactivas de los Códigos QR del Libro -->
+            <div class="space-y-2">
+              <p class="font-display font-bold text-xs uppercase tracking-wider text-maderaSuave">
+                🎵 Prueba los códigos QR sonoros de los 6 capítulos:
+              </p>
+              <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">
+                <button onclick="playMelody('brasil')" class="p-3 rounded-2xl bg-white hover:bg-green-50 border-2 border-pergamino text-left transition">
+                  <p class="font-display font-bold text-xs text-madera">🇧🇷 Brasil</p>
+                  <p class="text-[11px] text-lupaOscuro font-bold mt-0.5">🔊 QR Samba</p>
+                </button>
+                <button onclick="playMelody('china')" class="p-3 rounded-2xl bg-white hover:bg-red-50 border-2 border-pergamino text-left transition">
+                  <p class="font-display font-bold text-xs text-madera">🇨🇳 China</p>
+                  <p class="text-[11px] text-red-700 font-bold mt-0.5">🔊 QR Pentatónico</p>
+                </button>
+                <button onclick="playMelody('hungria')" class="p-3 rounded-2xl bg-white hover:bg-purple-50 border-2 border-pergamino text-left transition">
+                  <p class="font-display font-bold text-xs text-madera">🇭🇺 Hungría</p>
+                  <p class="text-[11px] text-purple-700 font-bold mt-0.5">🔊 QR Czardas</p>
+                </button>
+                <button onclick="playMelody('bolivia')" class="p-3 rounded-2xl bg-white hover:bg-amber-50 border-2 border-pergamino text-left transition">
+                  <p class="font-display font-bold text-xs text-madera">🇧🇴 Bolivia</p>
+                  <p class="text-[11px] text-amber-700 font-bold mt-0.5">🔊 QR Andino</p>
+                </button>
+                <button onclick="playMelody('india')" class="p-3 rounded-2xl bg-white hover:bg-blue-50 border-2 border-pergamino text-left transition">
+                  <p class="font-display font-bold text-xs text-madera">🇮🇳 India</p>
+                  <p class="text-[11px] text-blue-700 font-bold mt-0.5">🔊 QR Raga</p>
+                </button>
+                <button onclick="playMelody('aurora')" class="p-3 rounded-2xl bg-white hover:bg-pink-50 border-2 border-pergamino text-left transition">
+                  <p class="font-display font-bold text-xs text-madera">🇪🇸 España</p>
+                  <p class="text-[11px] text-pink-700 font-bold mt-0.5">🔊 QR Guitarra</p>
+                </button>
+              </div>
+            </div>
+
           </div>
         </div>
-
         <!-- PANEL 4: PODCAST -->
         <div id="tm-panel-podcast" class="hidden space-y-4">
           <div class="bg-crema rounded-2xl p-5 sm:p-6 border-2 border-pergamino space-y-5">
