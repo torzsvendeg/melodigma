@@ -539,38 +539,156 @@
         </div>
 
         <!-- PANEL 2: WEBSERIE -->
-        <div id="tm-panel-webserie" class="hidden bg-crema rounded-2xl p-5 border-2 border-pergamino space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <span class="text-xs font-extrabold uppercase text-rose-700 bg-rose-100 px-3 py-1 rounded-full">YouTube Kids · 1º Episodio Gratis + 3 Exclusivos de Pago</span>
-              <h3 class="font-display font-bold text-2xl text-madera mt-1">Los Secretos de Armonía: Especiales Festivos</h3>
+     <!-- PANEL 2: WEBSERIE YOUTUBE KIDS (REEMPLAZAR EN index.html) -->
+        <div id="tm-panel-webserie" class="hidden space-y-4">
+          <div class="bg-crema rounded-2xl p-5 sm:p-6 border-2 border-pergamino space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-pergamino/60 pb-4">
+              <div>
+                <span class="text-xs font-extrabold uppercase text-rose-700 bg-rose-100 px-3 py-1 rounded-full">YouTube Kids · 1.er Episodio Gratis + 3 Exclusivos de Pago</span>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-madera mt-1.5">Los Secretos de la Escuela Armonía</h3>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <button onclick="playWebseriesIntro()" class="px-4 py-2.5 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white font-display font-bold text-sm shadow-btn transition">
+                  ▶️ Sintonía Oficial
+                </button>
+                <a href="./tienda.html" class="px-4 py-2.5 rounded-2xl bg-dorado hover:bg-amber-400 text-madera font-display font-bold text-sm shadow-btn transition">
+                  🔓 Pack 3 Episodios (5,95 €)
+                </a>
+              </div>
             </div>
-            <button onclick="playWebseriesIntro()" class="px-4 py-2.5 rounded-2xl bg-rose-500 hover:bg-rose-600 text-white font-display font-bold text-sm shadow-btn">▶️ Sintonía Oficial</button>
-          </div>
-          <div id="webseries-intro-player" class="hidden bg-madera text-white rounded-2xl p-4 flex items-center justify-between gap-3">
-            <span class="font-display font-bold text-sm">🎶 Sonando sintonía oficial: "La Armonía del Mundo" · Productora Estel</span>
-            <span class="text-xs bg-dorado text-madera px-3 py-1 rounded-full font-extrabold">En emisión</span>
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
-            <div class="bg-white p-4 rounded-2xl border-2 border-lupa space-y-1.5">
-              <span class="inline-block px-2 py-0.5 rounded-full bg-green-100 text-lupaOscuro font-extrabold text-[10px]">GRATIS · EP. 1</span>
-              <p class="font-display font-bold text-sm text-madera">🎄 Especial Navidad: Villancicos entre Farolillos</p>
-              <p class="text-maderaSuave leading-relaxed">Un instrumento desaparece antes del concierto navideño. <strong>Li Wei</strong> investigará entre partituras, melodías navideñas y farolillos de colores para resolver el misterio.</p>
+
+            <div id="webseries-intro-player" class="hidden bg-madera text-white rounded-2xl p-4 flex items-center justify-between gap-3">
+              <span class="font-display font-bold text-sm">🎶 Sonando sintonía oficial: "Los Secretos de la Escuela Armonía" · Productora Estel</span>
+              <span class="text-xs bg-dorado text-madera px-3 py-1 rounded-full font-extrabold">En emisión</span>
             </div>
-            <div class="bg-white p-4 rounded-2xl border border-pergamino space-y-1.5">
-              <span class="inline-block px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-extrabold text-[10px]">EXCLUSIVO · EP. 2</span>
-              <p class="font-display font-bold text-sm text-madera">🎃 Especial Halloween: Melodías desde el Más Allá</p>
-              <p class="text-maderaSuave leading-relaxed">Un instrumento desaparece sin dejar rastro y su melodía suena sola entre las sombras. <strong>Luana Pereira, Nagy Emese, Li Wei y Diego Quispe</strong> siguen el rastro de las notas fantasma.</p>
-            </div>
-            <div class="bg-white p-4 rounded-2xl border border-pergamino space-y-1.5">
-              <span class="inline-block px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-extrabold text-[10px]">EXCLUSIVO · EP. 3</span>
-              <p class="font-display font-bold text-sm text-madera">🎭 Especial Carnaval: Ritmo, máscaras y misterio</p>
-              <p class="text-maderaSuave leading-relaxed">Inspirado en los grandes carnavales brasileños. <strong>Luana Pereira</strong> investiga la desaparición de un instrumento justo antes del gran pasacalles desde el auditorio.</p>
-            </div>
-            <div class="bg-white p-4 rounded-2xl border border-pergamino space-y-1.5">
-              <span class="inline-block px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 font-extrabold text-[10px]">EXCLUSIVO · EP. 4</span>
-              <p class="font-display font-bold text-sm text-madera">🥚 Especial Pascua: El Enigma de Pascua</p>
-              <p class="text-maderaSuave leading-relaxed">El Huevo de Oro ha desaparecido y alguien ha cambiado las pistas de lugar. <strong>Doña Beatriz Valcárcel</strong> y <strong>Arjun Sharma</strong> se convierten en detectives por un día.</p>
+
+            <!-- Cuadrícula de los 4 Episodios Especiales -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+              <!-- EPISODIO 1: NAVIDAD -->
+              <article class="bg-white rounded-3xl border-2 border-lupa shadow-sm overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative aspect-video bg-[#1E3368] overflow-hidden border-b-2 border-pergamino/50">
+                    <img src="./img/unnamed (26).jpg" alt="Especial Navidad: Villancicos entre Farolillos" class="w-full h-full object-cover" />
+                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-lupa text-white font-display font-bold text-xs shadow">
+                      🎄 GRATIS · EPISODIO 1
+                    </span>
+                  </div>
+                  <div class="p-5 space-y-2.5">
+                    <h4 class="font-display font-bold text-xl text-madera">1. Especial Navidad: Villancicos entre Farolillos</h4>
+                    <p class="text-xs sm:text-sm font-bold text-lupaOscuro">¡La Navidad ha llegado a la Escuela Armonía!</p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      Sus alumnos se preparan para celebrar un concierto muy especial, en el que la música y los villancicos llenarán cada rincón de alegría. Sin embargo, cuando descubren que uno de los instrumentos ha desaparecido, la armonía navideña se rompe por completo y la función corre el peligro de quedarse en silencio.
+                    </p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      <strong>Li Wei</strong> se verá envuelto en una investigación para descubrir quién está detrás de la desaparición, qué instrumento ha sido robado y dónde se encuentra escondido. Entre partituras, melodías navideñas y farolillos de colores, tendrá que seguir las pistas y descubrir la verdad antes de que comience el esperado concierto.
+                    </p>
+                    <p class="text-xs sm:text-sm font-bold italic text-terracota">
+                      ¿Conseguirá resolver el misterio a tiempo para salvar la celebración?
+                    </p>
+                  </div>
+                </div>
+                <div class="px-5 pb-5">
+                  <button onclick="playWebseriesIntro(); showToast('🎄 Reproduciendo Episodio 1: Villancicos entre Farolillos (Gratis)', 'success');"
+                    class="w-full py-2.5 rounded-2xl bg-lupa hover:bg-lupaOscuro text-white font-display font-bold text-sm shadow-btn transition">
+                    ▶️ Ver Episodio 1 Gratis en YouTube Kids
+                  </button>
+                </div>
+              </article>
+
+              <!-- EPISODIO 2: HALLOWEEN -->
+              <article class="bg-white rounded-3xl border-2 border-pergamino shadow-sm overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative aspect-video bg-[#2D2E38] overflow-hidden border-b-2 border-pergamino/50">
+                    <img src="./img/unnamed (27).jpg" alt="Especial Halloween: Melodías desde el Más Allá" class="w-full h-full object-cover" />
+                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-white font-display font-bold text-xs shadow">
+                      🎃 EXCLUSIVO · EPISODIO 2
+                    </span>
+                  </div>
+                  <div class="p-5 space-y-2.5">
+                    <h4 class="font-display font-bold text-xl text-madera">2. Especial Halloween: Melodías desde el Más Allá</h4>
+                    <p class="text-xs sm:text-sm font-bold text-amber-700">¡Halloween ha llegado a la Escuela Armonía!</p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      Sus alumnos se preparan para celebrar una velada terroríficamente divertida, rodeados de disfraces, calabazas iluminadas y música misteriosa. Sin embargo, la fiesta da un giro escalofriante cuando uno de los instrumentos desaparece sin dejar rastro y, al caer la noche, su melodía comienza a sonar completamente sola entre las sombras.
+                    </p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      Entre lápidas, sombras y sonidos misteriosos, <strong>Luana Pereira, Nagy Emese, Li Wei y Diego Quispe</strong> unirán sus fuerzas en una investigación contrarreloj para descubrir quién está detrás del suceso, qué instrumento es el que resuena y dónde se encuentra escondido, siguiendo el rastro de las notas fantasma.
+                    </p>
+                    <p class="text-xs sm:text-sm font-bold italic text-terracota">
+                      ¿Serán capaces de resolver el misterio antes de que termine la noche de Halloween?
+                    </p>
+                  </div>
+                </div>
+                <div class="px-5 pb-5">
+                  <a href="./tienda.html"
+                    class="block text-center w-full py-2.5 rounded-2xl bg-crema hover:bg-dorado text-madera font-display font-bold text-sm border-2 border-pergamino transition">
+                    🔒 Desbloquear con el Pack Webserie
+                  </a>
+                </div>
+              </article>
+
+              <!-- EPISODIO 3: CARNAVAL -->
+              <article class="bg-white rounded-3xl border-2 border-pergamino shadow-sm overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative aspect-video bg-[#1E6B7B] overflow-hidden border-b-2 border-pergamino/50">
+                    <img src="./img/unnamed (28).jpg" alt="Especial Carnaval: Ritmo, máscaras y misterio" class="w-full h-full object-cover" />
+                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-white font-display font-bold text-xs shadow">
+                      🎭 EXCLUSIVO · EPISODIO 3
+                    </span>
+                  </div>
+                  <div class="p-5 space-y-2.5">
+                    <h4 class="font-display font-bold text-xl text-madera">3. Especial Carnaval: Ritmo, máscaras y misterio</h4>
+                    <p class="text-xs sm:text-sm font-bold text-emerald-700">¡El Carnaval ha llegado a la Escuela Armonía!</p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      Sus alumnos se preparan para celebrar una fiesta llena de ritmo, color y alegría, inspirada en los grandes carnavales brasileños. Mientras todos ultiman los preparativos para el esperado desfile, <strong>Luana Pereira</strong> está especialmente emocionada: ¡es su celebración favorita! Sin embargo, justo antes de que comience el pasacalles desde el auditorio, uno de los instrumentos desaparece sin dejar rastro y la fiesta corre el peligro de quedarse sin compás.
+                    </p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      Dispuesta a llegar al fondo del asunto, Luana recorrerá los rincones de la Escuela Armonía entre máscaras misteriosas y un estallido de colores para descubrir quién está detrás de la desaparición, qué instrumento ha sido robado y dónde se encuentra escondido.
+                    </p>
+                    <p class="text-xs sm:text-sm font-bold italic text-terracota">
+                      ¿Conseguirá resolver el misterio antes de que comience el gran desfile de Carnaval?
+                    </p>
+                  </div>
+                </div>
+                <div class="px-5 pb-5">
+                  <a href="./tienda.html"
+                    class="block text-center w-full py-2.5 rounded-2xl bg-crema hover:bg-dorado text-madera font-display font-bold text-sm border-2 border-pergamino transition">
+                    🔒 Desbloquear con el Pack Webserie
+                  </a>
+                </div>
+              </article>
+
+              <!-- EPISODIO 4: PASCUA -->
+              <article class="bg-white rounded-3xl border-2 border-pergamino shadow-sm overflow-hidden flex flex-col justify-between">
+                <div>
+                  <div class="relative aspect-video bg-[#D9F2D0] overflow-hidden border-b-2 border-pergamino/50">
+                    <img src="./img/unnamed (29).jpg" alt="Especial Pascua: El Enigma de Pascua" class="w-full h-full object-cover" />
+                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-amber-500 text-white font-display font-bold text-xs shadow">
+                      🥚 EXCLUSIVO · EPISODIO 4
+                    </span>
+                  </div>
+                  <div class="p-5 space-y-2.5">
+                    <h4 class="font-display font-bold text-xl text-madera">4. Especial Pascua: El Enigma de Pascua</h4>
+                    <p class="text-xs sm:text-sm font-bold text-purple-700">¡La Pascua ha llegado a la Escuela Armonía!</p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      Sus profesores han preparado una gran búsqueda de huevos de Pascua escondidos por todas las aulas y pasillos. Sin embargo, justo antes de que comience el juego para los alumnos, descubren que el huevo especial, llamado el <strong>Huevo de Oro</strong>, con la recompensa final ha desaparecido y alguien ha cambiado las pistas de lugar.
+                    </p>
+                    <p class="text-xs sm:text-sm text-madera/90 leading-relaxed">
+                      <strong>Doña Beatriz Valcárcel</strong> y <strong>Arjun Sharma</strong> unirán sus talentos para resolver el caso antes de que los estudiantes terminen la búsqueda. Entre partituras, acertijos musicales y huevos de colores, ambos se convertirán en detectives por un día para averiguar quién está detrás del sabotaje y dónde está escondido el Huevo de Oro.
+                    </p>
+                    <p class="text-xs sm:text-sm font-bold italic text-terracota">
+                      ¿Conseguirán resolver el misterio a tiempo para salvar la gran búsqueda de Pascua?
+                    </p>
+                  </div>
+                </div>
+                <div class="px-5 pb-5">
+                  <a href="./tienda.html"
+                    class="block text-center w-full py-2.5 rounded-2xl bg-crema hover:bg-dorado text-madera font-display font-bold text-sm border-2 border-pergamino transition">
+                    🔒 Desbloquear con el Pack Webserie
+                  </a>
+                </div>
+              </article>
+
             </div>
           </div>
         </div>
